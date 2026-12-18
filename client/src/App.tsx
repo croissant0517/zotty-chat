@@ -96,6 +96,8 @@ export function App() {
           <Button
             onClick={() => {
               disconnect();
+              setUserName("");
+              setOpen(true);
             }}
           >
             離開聊天室
